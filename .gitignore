@@ -1,0 +1,14 @@
+# Raw captures and local logs can contain device-specific or personal data.
+# Keep them local; only add deliberately sanitized examples to this repository.
+*.log
+*.jsonl
+captures/
+
+# Local secrets or board configuration
+secrets.h
+
+# Build output and editor/OS noise
+build/
+.vscode/
+.DS_Store
+Thumbs.db
